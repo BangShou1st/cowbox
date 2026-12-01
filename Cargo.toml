@@ -39,7 +39,7 @@ similar = "2"
 sysinfo = { version = "0.36", default-features = false, features = ["disk"] }
 tempfile = "3"
 thiserror = "2"
-toml = "0.8"
+toml = "1.2"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
 walkdir = "2"
